@@ -1,0 +1,1 @@
+ C:\\src\\front-gui\\.dart_tool\\flutter_build\\7156eb64a6e5215075ee253da447e3c5\\native_assets.yaml: 

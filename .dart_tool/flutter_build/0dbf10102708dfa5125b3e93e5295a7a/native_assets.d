@@ -1,0 +1,1 @@
+ C:\\src\\front-dge\\.dart_tool\\flutter_build\\0dbf10102708dfa5125b3e93e5295a7a\\native_assets.yaml: 
